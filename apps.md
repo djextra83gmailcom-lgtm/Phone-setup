@@ -1,5 +1,5 @@
 # Phone Setup — Apps
 
-- **Required:** Niagara Launcher · Termux · Termux:X11 · Shizuku · Omalauncher (Arch Linux)
-- **Shizuku:** Canta · Material Files
-- **Daily:** Obsidian · LocalSend · YouTube · Gemini · Titanium
+- **Required apps:** Niagara Launcher · Termux · Termux:X11 · Shizuku · Omalauncher (Arch Linux)
+- **Shizuku apps:** Canta · Material Files
+- **Daily apps:** Obsidian · LocalSend · YouTube · Gemini · Titanium
