@@ -1,4 +1,4 @@
-# Rules
+# Rules & things
 
 - **Android:** enable developer options
 - **Shizuku:** enable battery exemption
